@@ -38,6 +38,21 @@ Use the Jumpspeak Week 49 Testing Pack as the canonical structure. Draft a brand
 
 Use a skimmable inventory and consistent concept cards. Each card includes its ID and title, iteration or net new, format, opening hook, linked parent ad or market gap, persona, awareness, product/offer and market, footage source, evidence, hypothesis, KPI target and kill rule, and what a win or loss would teach. Link any existing client-viewable brief or creative preview when available. Brief writing starts after client approval.
 
+### Check for repeat concepts before finalizing
+
+Run both checks before selecting the week's concepts. Repeat them for every concept and brief recommendation in the final draft, including anything added during revisions.
+
+1. **All prior testing plans for this client.** Find the full available history through the client's plan archive and links on past Asana testing-plan tasks. Open the plans and review their concept cards and brief recommendations, including ideas that never made it into production. Check every prior week.
+2. **Production queue and unlaunched briefs in Asana.** Search across the client's relevant Asana projects and queue sections, across all assignees. Open candidate tasks and linked briefs. Include queued, in-production, in-review, approved, scheduled and completed tasks when the brief has yet to launch. Use launch evidence or an explicit launch record rather than task completion alone. Treat unclear launch status as potentially unlaunched until verified.
+
+Compare the substance of each idea. Use title and brief ID to find likely matches, then compare the hypothesis, audience, angle, hook, format, offer and execution. For iterations, also compare the parent ad and proposed change. A renamed concept, a reworded hook or a minor execution change can still test the same idea.
+
+Remove duplicates from the proposed batch and replace them with distinct tests. Track prior ideas still in production as existing work in the private record. Keep an iteration of a previously launched concept only when the new hypothesis or test variable is materially different and supported by current performance evidence. Link the earlier plan or brief and explain what the new test will teach.
+
+Record the plan history reviewed, Asana projects and statuses checked, and any matches and decisions in the private research record. If older plans or linked briefs are missing or inaccessible, specify the gap to Giulia and mark the duplicate check incomplete. Keep the plan in private draft while any material overlap remains unresolved.
+
+### Coverage and approval
+
 Check product × persona, persona × awareness and format × awareness against the inventory. Give every required audience a concept or explain its absence this week. Reconcile totals by product, persona, awareness, test type, format and footage source. End with client decisions such as offer wording, claims or footage needs. Surface future test ideas only when they inform the current approval.
 
 Keep a private research record with the full source list, client rules, platform log with searches, counts and links, compliance checks, and internal follow-ups. Read Reddit, TikTok, Instagram, YouTube, Facebook, reviews (Amazon, Trustpilot, app stores, Google), forums, Quora and the web in Chrome and record any access gaps. Follow steps 1 to 5 of the Creative Testing Workflow when available. Use this file's instructions for the deliverable if the separate workflow reference cannot be opened.
