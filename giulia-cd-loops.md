@@ -1,5 +1,7 @@
 # Giulia's CD loops
 
+Shared rules and deliverable standards for all three loops. Each loop's step-by-step run instructions are in `loops/`. Every run reads this file and its own loop file fresh from GitHub.
+
 These complement Vivian's PM loops and don't overlap with them. Each one only drafts and comments on Asana tasks already assigned to Giulia. They never reassign, never change a status or a field, never complete a task, never post in Slack or email and never touch Meta ads (read only). There are no notifications: the task staying assigned to Giulia in Asana is the signal. Marker: every loop comment starts with "🎨 CD loop", so the next run skips work that's already done. They never use the words "ready for review", "good to share" or "approved", because Vivian's loops read those words as signals.
 
 None of the loops write briefs. Briefing (workflow step 6 onwards) stays with Giulia, and only after the client approves the testing plan.
